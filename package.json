@@ -1,0 +1,17 @@
+{
+  "name": "12factor-agents",
+  "version": "0.1.0",
+  "description": "12-factor app methodology for AI agents - TypeScript/Python",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "lint": "eslint src/**/*.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
